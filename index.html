@@ -1,0 +1,223 @@
+[12:24 pm, 19/12/2025] Suraj: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cricket Community | Join Now</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  cursor:pointer;
+}
+
+body{
+  height:100vh;
+  background:radial-gradient(circle at top,#0b3d2e,#021a12);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Poppins',sans-serif;
+  color:#fff;
+}
+
+/* Cricket light effects */
+.ball{
+  position:absolute;
+  width:130px;
+  height:130px;
+  background:rgba(0,255,120,0.2);
+  border-radius:50%;
+  filter:blur(45p…
+[12:25 pm, 19/12/2025] Suraj: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cricket Community | Join Now</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  cursor:pointer;
+}
+
+body{
+  height:100vh;
+  background:radial-gradient(circle at top,#0b3d2e,#021a12);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Poppins',sans-serif;
+  color:#fff;
+}
+
+/* Cricket light effects */
+.ball{
+  position:absolute;
+  width:130px;
+  height:130px;
+  background:rgba(0,255,120,0.2);
+  border-radius:50%;
+  filter:blur(45px);
+  animation:float 7s infinite alternate;
+}
+.ball.one{top:12%; left:18%;}
+.ball.two{bottom:18%; right:12%; animation-delay:2s;}
+.ball.three{top:60%; left:70%; animation-delay:4s;}
+
+@keyframes float{
+  from{transform:translateY(0);}
+  to{transform:translateY(-70px);}
+}
+
+/* Main Card */
+.card{
+  position:relative;
+  background:rgba(5,20,15,0.85);
+  border-radius:25px;
+  padding:45px 35px;
+  width:90%;
+  max-width:430px;
+  text-align:center;
+  box-shadow:0 0 40px rgba(0,255,120,0.4);
+  animation:pop 1.4s ease;
+}
+
+@keyframes pop{
+  from{transform:scale(.85); opacity:0;}
+  to{transform:scale(1); opacity:1;}
+}
+
+/* Glow Border */
+.card::before{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  border-radius:25px;
+  background:linear-gradient(90deg,#00ff99,#ffee00,#00ff99);
+  filter:blur(10px);
+  z-index:-1;
+  animation:borderMove 4s linear infinite;
+}
+
+@keyframes borderMove{
+  from{filter:hue-rotate(0deg);}
+  to{filter:hue-rotate(360deg);}
+}
+
+h1{
+  font-family:'Bebas Neue',cursive;
+  font-size:2.5rem;
+  letter-spacing:2px;
+  color:#00ff99;
+  margin-bottom:10px;
+  text-shadow:0 0 25px #00ff99;
+}
+
+.badge{
+  display:inline-block;
+  background:#00ff99;
+  color:#002214;
+  padding:6px 20px;
+  border-radius:50px;
+  font-size:.75rem;
+  font-weight:700;
+  margin-bottom:20px;
+  animation:pulse 1.6s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.1);}
+  100%{transform:scale(1);}
+}
+
+p{
+  font-size:.95rem;
+  line-height:1.6;
+  opacity:.9;
+}
+
+.features{
+  margin:20px 0;
+  font-size:.9rem;
+}
+
+.features div{
+  margin:6px 0;
+}
+
+.cta{
+  margin-top:25px;
+  padding:15px 38px;
+  background:linear-gradient(135deg,#00ff99,#ffee00);
+  border-radius:50px;
+  color:#002214;
+  font-weight:800;
+  letter-spacing:1px;
+  box-shadow:0 0 25px rgba(0,255,120,0.6);
+  animation:ctaPulse 1.4s infinite;
+}
+
+@keyframes ctaPulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.08);}
+  100%{transform:scale(1);}
+}
+
+.note{
+  margin-top:15px;
+  font-size:.75rem;
+  opacity:.65;
+}
+</style>
+</head>
+
+<body onclick="goWhatsApp()">
+
+<div class="ball one"></div>
+<div class="ball two"></div>
+<div class="ball three"></div>
+
+<div class="card">
+  <h1>CRICKET COMMUNITY</h1>
+  <div class="badge">✔ VERIFIED • ACTIVE</div>
+
+  <p>
+    Cricket lovers community<br>
+    Match discussion • Player talks • Updates
+  </p>
+
+  <div class="features">
+    <div>🏏 Live Match Groups</div>
+    <div>⚡ Fast WhatsApp Entry</div>
+    <div>🔥 Genuine Cricket Fans</div>
+  </div>
+
+  <div class="cta">JOIN ON WHATSAPP</div>
+
+  <div class="note">Redirecting to WhatsApp in 5 seconds</div>
+</div>
+
+<script>
+function goWhatsApp(){
+  window.location.href = "https://wa.me/919616734847";
+}
+
+// Auto redirect after 5 seconds
+setTimeout(goWhatsApp, 5000);
+</script>
+
+</body>
+</html>
